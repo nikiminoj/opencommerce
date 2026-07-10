@@ -1,0 +1,2 @@
+class ProductStatus
+end

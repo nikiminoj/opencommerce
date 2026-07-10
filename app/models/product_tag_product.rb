@@ -1,0 +1,2 @@
+class ProductTagProduct < ApplicationRecord
+end

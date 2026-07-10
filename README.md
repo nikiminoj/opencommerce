@@ -22,3 +22,7 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+```ruby
+ActionView::Template::Handlers::ERB.erb_implementation
+```
