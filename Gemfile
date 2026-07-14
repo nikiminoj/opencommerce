@@ -69,4 +69,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "herb", "~> 0.10.1"
+gem "herb", "~> 0.10.2"
